@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f1e9">
+  <title>Cart — Aurea</title>
+  <meta name="description" content="Your Aurea cart.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="cart">
+  <div class="grain" aria-hidden="true"></div>
+  <header class="site-header" id="header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="Aurea home">
+        <span class="brand-dot"></span>Aurea
+      </a>
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="product.html">Featured</a>
+        <a href="cart.html" class="active">Cart <span class="cart-count" data-cart-count>0</span></a>
+        <a href="checkout.html">Checkout</a>
+      </nav>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="wrap">
+        <p class="eyebrow reveal">Almost there</p>
+        <h1 class="reveal" data-delay="1">Your cart</h1>
+      </div>
+    </section>
+
+    <section class="section tight">
+      <div class="wrap">
+        <div id="cartView"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>© Aurea Store</span>
+      <nav aria-label="Footer">
+        <a href="shop.html">Shop</a>
+        <a href="cart.html">Cart</a>
+        <a href="checkout.html">Checkout</a>
+      </nav>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

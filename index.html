@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f1e9">
+  <title>Aurea — Simple objects, made well</title>
+  <meta name="description" content="Aurea is a small store of calm, useful objects for the home.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="home">
+  <div class="grain" aria-hidden="true"></div>
+  <header class="site-header" id="header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="Aurea home">
+        <span class="brand-dot"></span>Aurea
+      </a>
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="index.html" class="active">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="product.html">Featured</a>
+        <a href="cart.html">Cart <span class="cart-count" data-cart-count>0</span></a>
+        <a href="checkout.html">Checkout</a>
+      </nav>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="blob blob-a" data-float="0.18" aria-hidden="true"></div>
+      <div class="blob blob-b" data-float="-0.12" aria-hidden="true"></div>
+      <div class="wrap hero-inner">
+        <p class="eyebrow reveal">Small store · Made with care</p>
+        <h1 class="hero-title">
+          <span class="line"><span class="line-inner">Objects that make</span></span>
+          <span class="line"><span class="line-inner">a quiet room</span></span>
+          <span class="line"><span class="line-inner"><em>feel good.</em></span></span>
+        </h1>
+        <p class="lead reveal" data-delay="1">Five simple pieces for the table, the shelf and the morning light. No noise. Just good form.</p>
+        <div class="hero-actions reveal" data-delay="2">
+          <a class="btn btn-primary magnetic" href="shop.html">Explore the shop</a>
+          <a class="btn btn-ghost" href="product.html">See the featured piece</a>
+        </div>
+      </div>
+      <div class="hero-marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Slow mornings ✦ Honest materials ✦ Small batches ✦ Slow mornings ✦ Honest materials ✦ Small batches ✦</span>
+          <span>Slow mornings ✦ Honest materials ✦ Small batches ✦ Slow mornings ✦ Honest materials ✦ Small batches ✦</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <h2>Pick a few things</h2>
+          <a class="text-link" href="shop.html">View all products →</a>
+        </div>
+        <div class="product-grid" id="featuredGrid"></div>
+      </div>
+    </section>
+
+    <section class="section band">
+      <div class="wrap band-inner">
+        <div class="stat reveal">
+          <strong data-count="5">0</strong>
+          <span>objects, thoughtfully chosen</span>
+        </div>
+        <div class="stat reveal" data-delay="1">
+          <strong data-count="48">0</strong>
+          <span>hour dispatch on weekdays</span>
+        </div>
+        <div class="stat reveal" data-delay="2">
+          <strong data-count="100">0</strong>
+          <span>percent recycled packaging</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="cta reveal">
+          <h2>Ready when you are.</h2>
+          <p>Add a piece to the cart and see how easy it is.</p>
+          <a class="btn btn-primary magnetic" href="shop.html">Start shopping</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>© Aurea Store</span>
+      <nav aria-label="Footer">
+        <a href="shop.html">Shop</a>
+        <a href="cart.html">Cart</a>
+        <a href="checkout.html">Checkout</a>
+      </nav>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

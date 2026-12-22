@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f1e9">
+  <title>Checkout — Aurea</title>
+  <meta name="description" content="Aurea checkout.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="checkout">
+  <div class="grain" aria-hidden="true"></div>
+  <header class="site-header" id="header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="Aurea home">
+        <span class="brand-dot"></span>Aurea
+      </a>
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="product.html">Featured</a>
+        <a href="cart.html">Cart <span class="cart-count" data-cart-count>0</span></a>
+        <a href="checkout.html" class="active">Checkout</a>
+      </nav>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="wrap">
+        <p class="eyebrow reveal">Last step</p>
+        <h1 class="reveal" data-delay="1">Checkout</h1>
+      </div>
+    </section>
+
+    <section class="section tight">
+      <div class="wrap checkout-layout">
+        <form class="checkout-form reveal" id="checkoutForm" novalidate>
+          <label>
+            <span>Full name</span>
+            <input type="text" name="name" autocomplete="name" required placeholder="Ada Lovelace">
+          </label>
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" autocomplete="email" required placeholder="ada@example.com">
+          </label>
+          <label>
+            <span>Address</span>
+            <input type="text" name="address" autocomplete="street-address" required placeholder="12 Quiet Lane">
+          </label>
+          <label>
+            <span>City</span>
+            <input type="text" name="city" autocomplete="address-level2" required placeholder="Lisbon">
+          </label>
+          <button class="btn btn-primary magnetic" type="submit" id="placeOrder">Place order</button>
+          <p class="form-note" id="formNote" role="status"></p>
+        </form>
+
+        <aside class="summary reveal" data-delay="1" aria-live="polite">
+          <h2>Order summary</h2>
+          <div id="checkoutSummary"></div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>© Aurea Store</span>
+      <nav aria-label="Footer">
+        <a href="shop.html">Shop</a>
+        <a href="cart.html">Cart</a>
+        <a href="checkout.html">Checkout</a>
+      </nav>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
